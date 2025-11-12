@@ -1,0 +1,17 @@
+    1
+   / \
+  2   3
+ / \
+4   5
+
+
+class TreeNode:
+    def __init__(self, val=0, left=None, right=None):
+        self.val = val
+        self.left = left
+        self.right = right
+
+def height(root):
+    if not root:
+        return -1  # height in terms of edges
+    return 1 + max(height(root.left), height(root.right))
